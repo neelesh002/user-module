@@ -1,0 +1,198 @@
+/* ============================
+   FULL SCREEN WRAPPER
+============================ */
+.qfs-wrapper {
+  width: 100%;
+  background: #000;
+  padding: 50px 20px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+
+/* ============================
+   SEND QUERY SECTION (FULL WIDTH)
+============================ */
+.qfs-left-card {
+  width: 100%;
+}
+
+.qfs-heading {
+  text-align: center;
+  color: #d4a017;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.qfs-subtitle {
+  text-align: center;
+  color: #ccc;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+/* SUCCESS MESSAGE */
+.qfs-success {
+  width: 100%;
+  background: rgba(40, 167, 69, 0.15);
+  border: 1px solid #28a745;
+  padding: 14px;
+  border-radius: 6px;
+  color: #28a745;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.qfs-form {
+  width: 100%;
+  max-width: 900px;      /* Beautiful fixed form width */
+  margin: auto;          /* Center properly */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ROWS */
+.qfs-row {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.qfs-field {
+  flex: 1;
+}
+
+.qfs-field label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+/* INPUTS */
+.qfs-input {
+  background: #ecc665;
+  border: 1px solid #d1b25a;
+  padding: 12px;
+  border-radius: 6px;
+  color: #000;
+  font-weight: 500;
+  width: 100%;
+}
+
+.qfs-input::placeholder {
+  color: #000;
+  opacity: 0.7;
+}
+
+.qfs-input:focus {
+  border-color: #d4a017;
+  outline: none;
+  box-shadow: 0 0 6px rgba(212, 160, 23, 0.4);
+}
+
+/* TEXTAREA */
+.qfs-textarea {
+  min-height: 130px;
+  resize: none;
+}
+
+/* ERROR TEXT */
+.qfs-error {
+  color: #ff4d4d;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.qfs-error-border {
+  border-color: #ff4d4d !important;
+}
+
+/* SUBMIT BUTTON */
+.qfs-btn {
+  background: #d4a017;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  color: #000;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+  width: 100%;
+}
+
+.qfs-btn:hover {
+  background: #b08a12;
+}
+
+
+/* ============================
+   SUPPORT SECTION (FULL WIDTH)
+============================ */
+.qfs-right-support {
+  background: #111;
+  width: 100%;
+  padding: 40px 20px;
+  border-top: 2px solid #d4a017;
+  text-align: center;
+}
+
+.qfs-support-title {
+  color: #d4a017;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.qfs-support-text {
+  color: #ccc;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.qfs-support-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.qfs-support-btn {
+  background: #d4a017;
+  padding: 12px 22px;
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.qfs-support-btn:hover {
+  background: #b08a12;
+}
+
+
+/* ============================
+   RESPONSIVE FIX
+============================ */
+@media (max-width: 768px) {
+  .qfs-row {
+    flex-direction: column;
+  }
+
+  .qfs-form {
+    max-width: 100%;
+  }
+
+  .qfs-support-buttons {
+    flex-direction: column;
+  }
+
+  .qfs-support-btn {
+    width: 100%;
+  }
+}

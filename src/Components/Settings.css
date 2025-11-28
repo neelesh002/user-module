@@ -1,0 +1,93 @@
+/* Settings Page Styling */
+
+.settings-page {
+  min-height: 100vh;
+  background: black;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.settings-card {
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid #fed067;
+  border-radius: 15px;
+  padding: 40px 35px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 20px rgba(254, 208, 103, 0.2);
+  transition: all 0.3s ease;
+}
+
+.settings-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(254, 208, 103, 0.3);
+}
+
+.settings-card h2 {
+  color: #fed067;
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.settings-form .form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.settings-form label {
+  color: #fed067;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.settings-form input {
+  padding: 10px 12px;
+  border: 1px solid #fed067;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  outline: none;
+  transition: border-color 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.settings-form input:focus {
+  border-color: white;
+}
+
+.settings-btn {
+  width: 100%;
+  padding: 10px;
+  background: #fed067;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.settings-btn:hover {
+  background: white;
+  color: black;
+}
+
+.success-msg {
+  color: #fed067;
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.error-msg {
+  color: #ff6b6b;
+  font-size: 0.85rem;
+  margin-top: 5px;
+}

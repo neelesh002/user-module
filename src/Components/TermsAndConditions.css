@@ -1,0 +1,60 @@
+/* === Golden & Black Theme === */
+
+.terms-page {
+  background-color: #000;
+  color: #f5d47e;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ✅ Breadcrumb Section */
+.breadcrumb-section {
+  background-image: url("https://images.unsplash.com/photo-1616469829851-14b6c208e4d8?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.breadcrumb-section .overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.breadcrumb-title {
+  color: #f5d47e;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.breadcrumb-subtitle {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+/* ✅ Main Content */
+.terms-content {
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  color: #f5d47e;
+  margin-top: 30px;
+  border: 2px solid #f5d47e;
+  padding-left: 10px;
+  font-weight: 600;
+}
+
+.terms-content p {
+  color: #dcdcdc;
+  font-size: 1rem;
+  margin-top: 10px;
+  margin-bottom: -2px;
+}

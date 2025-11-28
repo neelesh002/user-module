@@ -1,0 +1,423 @@
+/* ===========================================================
+   SalonServices.css — Scoped to .salon-services to avoid Bootstrap
+   =========================================================== */
+
+/* ---------- Scope root ---------- */
+.salon-services {
+  --gold: #fed067;
+  --gold-dark: #e2b260;
+  --bg: #000;
+  --card-bg: #0f0f0f;
+  --muted: #bbbbbb;
+  color: #fff;
+  background: var(--bg);
+  min-height: 100vh;
+  padding: 48px 20px;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* ---------- Header ---------- */
+.salon-services .services-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.salon-services .services-header h1 {
+  color: var(--gold);
+  font-size: 2.4rem;
+  margin: 0 0 6px;
+  line-height: 1.05;
+  font-weight: 700;
+}
+
+.salon-services .services-header p {
+  color: #cfcfcf;
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+/* ========== Grid ========== */
+/* use CSS grid with safe min widths */
+.salon-services .services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* ========== Service Card ========== */
+.salon-services .service-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 2px solid rgba(254,208,103,0.12);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .22s ease, box-shadow .22s ease;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+  min-height: 380px;
+}
+
+/* Hover lifted card */
+.salon-services .service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 36px rgba(254,208,103,0.08);
+  border-color: rgba(254,208,103,0.25);
+}
+
+/* image safe (no bootstrap object-fit conflicts) */
+.salon-services .service-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 2px solid rgba(254,208,103,0.12);
+}
+
+/* content */
+.salon-services .service-content {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1 1 auto;
+}
+
+/* title & description */
+.salon-services .service-content h2 {
+  margin: 0;
+  color: var(--gold);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.salon-services .service-content p {
+  margin: 0;
+  color: #cfcfcf;
+  font-size: 0.92rem;
+  line-height: 1.3;
+}
+
+/* duration & price line */
+.salon-services .service-duration {
+  color: #e9c86e;
+  font-size: 0.9rem;
+  margin-top: 6px;
+}
+
+.salon-services .service-price {
+  color: var(--gold);
+  font-weight: 700;
+  margin-top: 6px;
+  font-size: 1.05rem;
+}
+
+/* ========== Button Group ========== */
+/* scoped .btn-group to avoid bootstrap */
+.salon-services .btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: auto; /* push to bottom */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Standard button base (prevents bootstrap override) */
+.salon-services .btn-base {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  outline: none;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+  box-sizing: border-box;
+  user-select: none;
+  line-height: 1;
+}
+
+/* BOOK NOW — gold filled */
+.salon-services .book-now-btn {
+  composes: btn-base;
+  background: var(--gold);
+  color: #000;
+  border: 2px solid transparent;           /* FIX: constant border */
+  height: 40px;                             /* FIX: stable height */
+  min-width: 110px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background-clip: padding-box;
+}
+
+.salon-services .book-now-btn:hover {
+  background: #0b0b0b;
+  color: var(--gold);
+  border-color: var(--gold);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(254,208,103,0.08);
+}
+
+/* ADD TO CART — outlined */
+.salon-services .add-to-cart-btn {
+  composes: btn-base;
+  background: transparent;
+  color: var(--gold);
+  border: 2px solid var(--gold);           /* FIX: same border thickness */
+  height: 40px;
+  min-width: 110px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background-clip: padding-box;
+}
+
+.salon-services .add-to-cart-btn:hover {
+  background: var(--gold);
+  color: #000;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(254,208,103,0.08);
+}
+
+/* Wishlist heart */
+.salon-services .wishlist-btn {
+  composes: btn-base;
+  background: transparent;
+  color: var(--gold);
+  border: 2px solid rgba(254,208,103,0.12);
+  width: 44px;
+  height: 44px;
+  padding: 6px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.salon-services .wishlist-btn:hover {
+  background: rgba(254,208,103,0.08);
+  transform: scale(1.05);
+}
+
+/* Liked state */
+.salon-services .wishlist-btn.liked {
+  background: rgba(254,208,103,0.16);
+  border-color: rgba(254,208,103,0.35);
+  box-shadow: 0 6px 14px rgba(254,208,103,0.06);
+}
+
+/* ensure lucide icons inherit color */
+.salon-services .wishlist-btn svg {
+  color: inherit;
+  width: 20px;
+  height: 20px;
+}
+
+/* ========== Modals (Booking / Add-To-Cart) ========== */
+.salon-services .booking-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  z-index: 2200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* booking-content */
+.salon-services .booking-content {
+  width: 100%;
+  max-width: 460px;
+  background: linear-gradient(180deg, #121212, #0d0d0d);
+  border-radius: 12px;
+  border: 2px solid rgba(254,208,103,0.14);
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  color: #fff;
+  position: relative;
+}
+
+/* close */
+.salon-services .close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: var(--gold);
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.salon-services .close-btn:hover { transform: scale(1.06); }
+
+/* headings inside modal */
+.salon-services .booking-content h2 {
+  margin: 6px 0 4px;
+  color: var(--gold);
+  font-size: 1.25rem;
+}
+
+.salon-services .booking-content p {
+  margin: 0 0 10px;
+  color: #cfcfcf;
+}
+
+/* inputs wrapper */
+.salon-services .booking-content input[type="date"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #000;
+  color: #fff;
+  border: 1px solid rgba(254,208,103,0.16);
+  box-sizing: border-box;
+  font-size: 0.95rem;
+}
+
+/* friendly focus */
+.salon-services .booking-content input[type="date"]:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(254,208,103,0.14);
+  border-color: var(--gold);
+}
+
+/* time slots section */
+.salon-services .slots-section { margin-top: 12px; }
+
+/* slots grid */
+.salon-services .slots-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+/* slot buttons */
+.salon-services .slot-btn {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid rgba(254,208,103,0.18);
+  padding: 8px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: transform 0.14s, background 0.14s, color 0.14s;
+  white-space: nowrap;
+}
+
+/* selected / hover states */
+.salon-services .slot-btn:hover { transform: translateY(-3px); }
+.salon-services .slot-btn.selected {
+  background: var(--gold);
+  color: #000;
+  border-color: var(--gold);
+  box-shadow: 0 6px 18px rgba(254,208,103,0.08);
+}
+
+/* no slots text */
+.salon-services .no-slots { color: #bbb; margin: 8px 0; }
+
+/* modal actions */
+.salon-services .modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 14px;
+}
+
+/* outline & gold buttons in modal */
+.salon-services .btn-outline {
+  background: transparent;
+  color: #d1d1d1;
+  border: 2px solid rgba(255,255,255,0.06);
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.salon-services .btn-outline:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+.salon-services .btn-gold {
+  background: var(--gold);
+  color: #000;
+  border: 2px solid transparent;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.salon-services .btn-gold:hover {
+  background: #0b0b0b;
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+/* ---------- Date picker icon color fix (webkit) ---------- */
+.salon-services .booking-content input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(85%) sepia(80%) saturate(500%) hue-rotate(350deg) brightness(110%);
+  cursor: pointer;
+}
+
+/* Firefox date appearance fix */
+.salon-services .booking-content input[type="date"] {
+  color-scheme: dark;
+}
+
+/* ---------- Scrollbar for slots (subtle) ---------- */
+.salon-services .slots-grid::-webkit-scrollbar { width: 8px; }
+.salon-services .slots-grid::-webkit-scrollbar-thumb {
+  background: rgba(254,208,103,0.18);
+  border-radius: 12px;
+}
+
+/* ========== Responsive tweaks ========== */
+@media (max-width: 900px) {
+  .salon-services .services-header h1 { font-size: 1.8rem; }
+  .salon-services .service-card img { height: 160px; }
+  .salon-services .book-now-btn,
+  .salon-services .add-to-cart-btn { min-width: 96px; height: 38px; }
+  .salon-services .service-content { padding: 12px; }
+}
+
+@media (max-width: 520px) {
+  .salon-services { padding: 20px 12px; }
+  .salon-services .services-grid { gap: 16px; }
+  .salon-services .service-card { min-height: 360px; }
+  .salon-services .slots-grid { max-height: 180px; }
+}
+
+/* ========== Accessibility: focus outlines ========== */
+.salon-services .btn-base:focus,
+.salon-services .book-now-btn:focus,
+.salon-services .add-to-cart-btn:focus,
+.salon-services .wishlist-btn:focus,
+.salon-services .slot-btn:focus,
+.salon-services .btn-gold:focus {
+  outline: 3px solid rgba(254,208,103,0.16);
+  outline-offset: 2px;
+}
+
+/* ========== Prevent Bootstrap global rules from breaking layout =
+   These are targeted resets inside .salon-services to ensure bootstrap .btn/.card/.row don't override */
+.salon-services .btn { all: unset; } /* only affects elements with `.btn` inside scope */
+.salon-services .card { all: unset; } 
+.salon-services .row { margin: 0; gap: 0; } 
+
+/* Note: 'all: unset' used only inside scope to avoid interfering globally.
+   If you rely on Bootstrap utility classes inside this component, remove the last 3 rules. */

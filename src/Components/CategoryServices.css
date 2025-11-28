@@ -1,0 +1,149 @@
+/* MASTER WRAPPER */
+.category-page {
+  background: #000;
+  padding: 40px 20px;
+  color: #fff;
+  min-height: 100vh;
+  font-family: Inter, sans-serif;
+}
+
+/* HEADER */
+.category-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.category-header h1 {
+  color: #fed067;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.category-header p {
+  color: #d0d0d0;
+  font-size: 14px;
+}
+
+/* GRID FIX — NO STRETCH, NO HORIZONTAL BREAK */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+/* CARD FIXED HEIGHT + FLEX COLUMN */
+.category-card {
+  background: #0e0e0e;
+  border: 1px solid rgba(254, 208, 103, 0.35);
+  border-radius: 12px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 380px;
+  height: auto;
+
+  transition: 0.25s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+/* IMAGE */
+.category-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.category-content {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.category-title {
+  color: #fed067;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.category-desc {
+  color: #d0d0d0;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.category-duration {
+  color: #e6c365;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.category-price {
+  color: #fed067;
+  font-size: 20px;
+  font-weight: 800;
+  margin-top: 8px;
+}
+
+/* ACTION BUTTONS */
+.category-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: auto;
+}
+
+.btn-book {
+  flex: 1;
+  background: #fed067;
+  color: #000;
+  font-weight: 700;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.btn-book:hover {
+  background: #000;
+  color: #fed067;
+  border: 1px solid #fed067;
+}
+
+.btn-cart {
+  flex: 1;
+  background: transparent;
+  border: 2px solid #fed067;
+  color: #fed067;
+  font-weight: 700;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.btn-cart:hover {
+  background: #fed067;
+  color: #000;
+}
+
+/* WISHLIST */
+.btn-wish {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(254, 208, 103, 0.1);
+  border: 1px solid rgba(254, 208, 103, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-wish.liked {
+  background: rgba(254, 208, 103, 0.4);
+  border-color: #fed067;
+}

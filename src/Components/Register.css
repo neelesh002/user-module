@@ -1,0 +1,170 @@
+/* PAGE */
+.register-page {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #000;
+  min-height: 100vh;
+}
+ 
+/* CARD */
+.register-card {
+  width: 100%;
+  max-width: 950px;
+  padding: 40px 50px;
+  background: #000;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 204, 102, 0.4);
+  color: white;
+}
+ 
+.register-card h2 {
+  text-align: center;
+  color: #f9c85b;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+ 
+/* GRID */
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-bottom: 25px;
+}
+ 
+/* FIELD */
+.field label {
+  color: #f9c85b;
+  font-size: 15px;
+  margin-bottom: 6px;
+  display: block;
+}
+ 
+/* INPUT BOX */
+.input-box {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+ 
+.input-box input,
+.input-box select {
+  width: 100%;
+  padding: 14px 14px;
+  background: transparent;
+  color: #fff;
+  border: 2px solid #f9c85b;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+ 
+.input-box input:focus,
+.input-box select:focus {
+  border-color: #ffdc7b;
+  box-shadow: 0 0 10px rgba(255, 204, 102, 0.5);
+}
+ 
+/* REMOVE ALL ICONS */
+.input-icon {
+  display: none !important;
+}
+ 
+/* EYE ICON ONLY */
+.eye {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #f9c85b;
+  font-size: 18px;
+  z-index: 5;
+  pointer-events: auto;
+}
+ 
+/* ERROR TEXT */
+.error {
+  color: red;
+  margin-top: 5px;
+  font-size: 13px;
+}
+ 
+/* BUTTON */
+.btn {
+  width: 100%;
+  padding: 15px;
+  background: #f9c85b;
+  border: none;
+  color: black;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+ 
+.btn:hover {
+  background: #ffdd77;
+}
+ 
+/* LOGIN LINK */
+.login {
+  text-align: center;
+  margin-top: 12px;
+  color: white;
+}
+ 
+.login span {
+  color: #f9c85b;
+  cursor: pointer;
+  text-decoration: underline;
+}
+/* DROPDOWN FIX */
+.input-box select {
+  width: 100%;
+  padding: 14px 14px;
+  background: #111;  /* now visible */
+  color: #fff;
+  border: 2px solid #f9c85b;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  appearance: none; /* removes default browser arrow */
+}
+ 
+/* Custom dropdown arrow */
+.input-box select {
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%23f9c85b' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 18px;
+}
+ 
+/* DATE PICKER FIX (Calendar icon visible) */
+.input-box input[type="date"] {
+  background: #111;
+  color: #fff;
+}
+ 
+/* Force calendar icon visible */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1); /* makes icon white */
+  cursor: pointer;
+}
+ 
+/* LOGIN LINK → GOLD BUTTON STYLE */
+.login span {
+  color: #f9c85b;   /* golden text */
+  cursor: pointer;
+  text-decoration: underline;
+  background: transparent !important; /* no background */
+  padding: 0;       /* no padding */
+  font-weight: 600;
+}
+ 
+.login span:hover {
+  color: #ffdd77;   /* lighter gold on hover */
+}
+ 

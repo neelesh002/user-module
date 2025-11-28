@@ -1,0 +1,312 @@
+/* RESET BOOTSTRAP INTERFERENCE (IMPORTANT FIX) */
+.wishlist-page * {
+  box-sizing: border-box !important;
+  border: none !important;
+  outline: none !important;
+}
+
+/* ===========================
+   WISHLIST PAGE MAIN
+=========================== */
+.wishlist-page {
+  background-color: #000;
+  color: #fff;
+  min-height: 100vh;
+  padding: 50px 20px;
+}
+
+.wishlist-title {
+  text-align: center;
+  color: #fed067;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.wishlist-empty {
+  text-align: center;
+  color: #aaa;
+  font-size: 1.3rem;
+  margin-top: 50px;
+}
+
+/* ===========================
+   GRID
+=========================== */
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 300px);
+  gap: 25px;
+  justify-content: center;
+}
+
+/* ===========================
+   CARD
+=========================== */
+.wishlist-card {
+  background: rgba(0, 0, 0, 0.75);
+  border: 2px solid #fed067 !important;
+  border-radius: 15px;
+  box-shadow: 0 0 14px rgba(254, 208, 103, 0.25);
+  overflow: hidden;
+  height: auto;
+  width: 300px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 15px;
+  transition: 0.3s ease;
+}
+
+.wishlist-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 20px #fed067;
+}
+
+/* ===========================
+   REMOVE BUTTON
+=========================== */
+.card-remove-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #fed067;
+  color: #000;
+  border-radius: 50%;
+  width: 35px !important;
+  height: 35px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px !important;
+  cursor: pointer;
+  z-index: 20;
+  transition: 0.3s ease;
+}
+
+.card-remove-icon:hover {
+  background: #fff2c4;
+  transform: scale(1.15);
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+.wishlist-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid #fed067 !important;
+}
+
+/* ===========================
+   CONTENT TEXT
+=========================== */
+.wishlist-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 10px;
+  color: #fed067;
+}
+
+.wishlist-salon,
+.wishlist-desc,
+.wishlist-duration {
+  padding: 0 10px;
+}
+
+.wishlist-desc {
+  color: #ccc;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.wishlist-duration {
+  color: #fed067;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.wishlist-price {
+  padding: 10px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fed067;
+}
+
+/* ===========================
+   BUTTON GROUP
+=========================== */
+.wishlist-btns {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  margin-top: auto;
+}
+
+.wish-book-btn,
+.wish-cart-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px !important;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* ---- BOOK NOW ---- */
+.wish-book-btn {
+  background: #fed067;
+  color: #000;
+}
+
+.wish-book-btn:hover {
+  background: #000;
+  color: #fed067;
+  border: 2px solid #fed067 !important;
+  transform: translateY(-2px);
+}
+
+/* ---- ADD TO CART ---- */
+.wish-cart-btn {
+  background: transparent;
+  border: 2px solid #fed067 !important;
+  color: #fed067;
+}
+
+.wish-cart-btn:hover {
+  background: #fed067;
+  color: #000;
+  transform: translateY(-2px);
+}
+
+/* REMOVE weird half-border BUG */
+.wish-book-btn,
+.wish-cart-btn {
+  border-bottom-width: 2px !important;
+}
+
+/* ===========================
+   POPUP MODAL
+=========================== */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5000;
+}
+
+.popup-box {
+  background: #111;
+  border: 2px solid #fed067 !important;
+  border-radius: 15px;
+  padding: 30px;
+  width: 90%;
+  max-width: 400px;
+  color: white;
+  box-shadow: 0 0 18px rgba(254, 208, 103, 0.2);
+}
+
+.popup-box h3 {
+  text-align: center;
+  color: #fed067;
+}
+
+/* Inputs */
+.popup-box input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #fed067 !important;
+  background-color: #000;
+  color: white;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+/* Date icon gold */
+.popup-box input::-webkit-calendar-picker-indicator {
+  filter: invert(90%) sepia(80%) saturate(800%) hue-rotate(350deg);
+}
+
+/* ===========================
+   TIME BUTTONS
+=========================== */
+.slot-grid {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.slot-btn {
+  background: #000;
+  border: 1px solid #fed067 !important;
+  color: #fed067;
+  padding: 8px 14px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.slot-btn:hover {
+  background: #fed067;
+  color: #000;
+}
+
+.slot-btn.selected {
+  background: #fed067;
+  color: #000;
+  box-shadow: 0 0 10px #fed067;
+}
+
+/* ===========================
+   POPUP BUTTONS
+=========================== */
+.popup-btns {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.popup-btns button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px !important;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.popup-btns button:first-child {
+  background: #fed067;
+  color: #000;
+}
+
+.popup-btns button:first-child:hover {
+  background: #000;
+  color: #fed067;
+  border: 2px solid #fed067 !important;
+}
+
+.popup-btns button:last-child {
+  border: 2px solid #fed067 !important;
+  background: transparent;
+  color: #fed067;
+}
+
+.popup-btns button:last-child:hover {
+  background: #fed067;
+  color: #000;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 480px) {
+  .wishlist-grid {
+    grid-template-columns: 1fr;
+  }
+}
