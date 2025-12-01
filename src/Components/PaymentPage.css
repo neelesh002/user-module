@@ -168,3 +168,33 @@
   width: 90%;
   max-width: 350px;
 }
+/* =============== MOBILE RESPONSIVE FIX =============== */
+@media (max-width: 768px) {
+
+  .payment-layout {
+    flex-direction: column !important;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .summary-card,
+  .payment-card {
+    width: 90% !important;
+    margin: 0 auto;
+  }
+
+  .payment-bg {
+    padding: 10px;
+  }
+
+  .payment-header h2 {
+    font-size: 20px;
+  }
+
+  .dual {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
